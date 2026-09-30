@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web.xn--jfcloud-9r4kt520aujtd.com/sitemap.xml
